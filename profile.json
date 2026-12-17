@@ -19,28 +19,28 @@
   "projects": [
     {
       "repo": "phishquest",
-      "description": "Adaptive cybersecurity awareness game with realistic phishing, fake login, and UPI scam simulations plus instructor analytics.",
+      "description": "Adaptive cybersecurity game with phishing, fake login & UPI sims.",
       "language": "Java",
       "language_color": "#b07219"
     },
     {
       "repo": "Airport_Control_Tower_Simulator",
-      "description": "Air traffic control simulator with custom from-scratch data structures (hash tables, heaps, graphs) and live browser radar UI.",
+      "description": "Air traffic simulator using custom data structures & live radar.",
       "language": "Java",
       "language_color": "#b07219"
     },
     {
       "repo": "Game-Popularity-Forecast",
-      "description": "ML web app predicting video game popularity scores from genre, platform, price, and critic scores using LightGBM and Gradio.",
+      "description": "ML web app predicting game popularity with LightGBM & Gradio.",
       "language": "Python",
       "language_color": "#3572A5"
     },
     {
       "repo": "The-Awakening-of-Lost-World",
-      "description": "Unreal Engine 5 action-adventure 3D game project built with Blueprints and C++ gameplay systems.",
+      "description": "UE5 3D action-adventure game built with Blueprints & C++.",
       "language": "C++",
       "language_color": "#f34b7d"
     }
   ],
-  "tools": ["java", "cpp", "unreal", "python", "react", "springboot", "mysql", "docker", "gradle", "maven", "git", "vscode"]
+  "tools": ["java", "cpp", "unreal", "python", "react", "spring", "mysql", "docker", "gradle", "maven", "git", "vscode"]
 }
