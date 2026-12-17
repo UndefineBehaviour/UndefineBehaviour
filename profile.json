@@ -1,0 +1,46 @@
+{
+  "username": "UndefineBehaviour",
+  "name": "undefine.behavior_",
+  "accent": "#ff8c00",
+  "roles": ["Java & Software Developer", "Unreal Engine Game Dev"],
+  "chips": ["@UndefineBehaviour", "Mumbai"],
+  "headlines": [
+    "BSc IT student building games & secure software.",
+    "Unreal Engine 5 • C++ • Java • Blueprint scripting.",
+    "Turning complex problems into playable experiences."
+  ],
+  "about": "BSc IT student specializing in Game Development and Software Development. Skilled in Unreal Engine 5, C++, Java, and Blueprint scripting.",
+  "now": "building cybersecurity games, airport simulators, and ML-powered game analytics",
+  "links": [
+    {"kind": "github", "label": "GitHub", "handle": "UndefineBehaviour", "url": "https://github.com/UndefineBehaviour"},
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/parth-borkar-2a2b571ba", "url": "https://www.linkedin.com/in/parth-borkar-2a2b571ba/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "phishquest",
+      "description": "Adaptive cybersecurity awareness game with realistic phishing, fake login, and UPI scam simulations plus instructor analytics.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Airport_Control_Tower_Simulator",
+      "description": "Air traffic control simulator with custom from-scratch data structures (hash tables, heaps, graphs) and live browser radar UI.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Game-Popularity-Forecast",
+      "description": "ML web app predicting video game popularity scores from genre, platform, price, and critic scores using LightGBM and Gradio.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "The-Awakening-of-Lost-World",
+      "description": "Unreal Engine 5 action-adventure 3D game project built with Blueprints and C++ gameplay systems.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    }
+  ],
+  "tools": ["java", "cpp", "unreal", "python", "react", "springboot", "mysql", "docker", "gradle", "maven", "git", "vscode"]
+}
