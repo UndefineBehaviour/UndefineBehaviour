@@ -2,14 +2,14 @@
   "username": "UndefineBehaviour",
   "name": "undefine.behavior_",
   "accent": "#ff8c00",
-  "roles": ["Java & Software Developer", "Unreal Engine Game Dev"],
+  "roles": ["Java & Software Developer", "Unreal Engine Game Dev", "MCA Student"],
   "chips": ["@UndefineBehaviour", "Mumbai"],
   "headlines": [
-    "BSc IT student building games & secure software.",
+    "MCA student building Java backends & UE5 games.",
     "Unreal Engine 5 • C++ • Java • Blueprint scripting.",
     "Turning complex problems into playable experiences."
   ],
-  "about": "BSc IT student specializing in Game Development and Software Development. Skilled in Unreal Engine 5, C++, Java, and Blueprint scripting.",
+  "about": "First-Year MCA student at GNIMS, Mumbai and B.Sc. IT graduate. Building Java & Spring Boot applications, Unreal Engine 5 games, and practical software.",
   "now": "building cybersecurity games, airport simulators, and ML-powered game analytics",
   "links": [
     {"kind": "github", "label": "GitHub", "handle": "UndefineBehaviour", "url": "https://github.com/UndefineBehaviour"},
